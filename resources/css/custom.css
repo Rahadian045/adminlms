@@ -1,0 +1,874 @@
+/* =========================
+   COLOR SYSTEM
+========================= */
+.text-purple {
+    color: #6f42c1;
+}
+
+/* =========================
+   HEADER GLOBAL
+========================= */
+header {
+    box-shadow: inset 0 -40px 60px rgba(0,0,0,0.05);
+}
+
+header img {
+    animation: float 4s ease-in-out infinite;
+}
+
+/* Floating image */
+@keyframes float {
+    0% { transform: translateY(0); }
+    50% { transform: translateY(-12px); }
+    100% { transform: translateY(0); }
+}
+
+/* =========================
+   HEADER BUTTON
+========================= */
+.header-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 14px 30px;
+    border-radius: 14px; /* ⬅️ lebih elegan dari 999px */
+    font-weight: 600;
+    font-size: 16px;
+    font-family: 'Poppins', sans-serif;
+    transition: all 0.3s ease;
+    text-decoration: none;
+    backdrop-filter: blur(4px);
+}
+
+/* PRIMARY BUTTON */
+.header-btn-primary {
+    background: linear-gradient(135deg, #6f42c1, #59339d);
+    color: #fff;
+    box-shadow: 0 12px 30px rgba(111, 66, 193, 0.35);
+}
+
+.header-btn-primary:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 18px 45px rgba(111, 66, 193, 0.45);
+    color: #fff;
+}
+
+/* OUTLINE BUTTON */
+.header-btn-outline {
+    background-color: rgba(255,255,255,0.85);
+    color: #6f42c1;
+    border: 2px solid rgba(111, 66, 193, 0.4);
+}
+
+.header-btn-outline:hover {
+    background-color: #6f42c1;
+    color: #fff;
+    transform: translateY(-3px);
+}
+
+/* =========================
+   BOOTSTRAP BUTTON (OPTIONAL)
+========================= */
+.btn-purple {
+    background-color: #6f42c1;
+    color: #fff;
+    border: none;
+}
+
+.btn-purple:hover {
+    background-color: #59339d;
+    color: #fff;
+}
+
+.btn-outline-purple {
+    border: 2px solid #6f42c1;
+    color: #6f42c1;
+}
+
+.btn-outline-purple:hover {
+    background-color: #6f42c1;
+    color: #fff;
+}
+/*  */
+/* =========================
+   HERO IMAGE CARD
+========================= */
+.hero-image-card {
+    position: relative;
+    background: #fff;
+    border-radius: 28px;
+    overflow: hidden;
+    box-shadow: 0 30px 60px rgba(0,0,0,0.12);
+}
+
+/* IMAGE */
+.hero-image-card img {
+    width: 100%;
+    height: 360px;
+    object-fit: cover;
+}
+
+/* BADGE */
+.hero-image-badge {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    background: rgba(255,255,255,0.9);
+    color: #6f42c1;
+    padding: 8px 16px;
+    border-radius: 999px;
+    font-size: 14px;
+    font-weight: 600;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.12);
+}
+
+/* FOOTER */
+.hero-image-footer {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    padding: 20px;
+    background: linear-gradient(
+        to top,
+        rgba(111,66,193,0.85),
+        rgba(111,66,193,0)
+    );
+    color: #fff;
+}
+
+.hero-image-footer h5 {
+    margin: 0;
+    font-weight: 600;
+}
+
+.hero-image-footer p {
+    margin: 4px 0 0;
+    font-size: 14px;
+    opacity: 0.9;
+}
+@media (max-width: 992px) {
+    .hero-image-card img {
+        height: 260px;
+    }
+}
+/*  */
+/* =========================
+   FEATURE BOX (LEFT)
+/* =========================
+   FEATURE SECTION
+========================= */
+.feature-box {
+    background: linear-gradient(
+        135deg,
+        rgba(111,66,193,0.10),
+        rgba(111,66,193,0.04)
+    );
+    border-radius: 24px;
+    padding: 42px;
+    border: 1px solid rgba(111,66,193,0.12);
+}
+
+/* ITEM */
+.feature-item {
+    display: flex;
+    gap: 18px;
+    margin-bottom: 26px;
+}
+
+.feature-item:last-child {
+    margin-bottom: 0;
+}
+
+/* ICON */
+.feature-item i {
+    font-size: 18px;
+    color: #6f42c1;
+    background: #fff;
+    width: 44px;
+    height: 44px;
+    border-radius: 14px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 8px 18px rgba(111,66,193,0.18);
+}
+
+/* TEXT */
+.feature-item h6 {
+    margin: 0;
+    font-weight: 600;
+    color: #3a235f;
+}
+
+.feature-item p {
+    margin: 6px 0 0;
+    font-size: 14px;
+    color: #555;
+}
+
+/* =========================
+   IMAGE CARD
+========================= */
+.feature-image-card {
+    border-radius: 30px;
+    overflow: hidden;
+    box-shadow: 0 28px 60px rgba(111,66,193,0.18);
+    border: 1px solid rgba(111,66,193,0.15);
+}
+
+.feature-image-card img {
+    width: 80%;
+    height: 420px;
+    object-fit: cover;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+@media (max-width: 992px) {
+    .feature-image-card img {
+        height: 260px;
+    }
+}
+/*  */
+
+/* =========================
+   PEMBELAJARAN TERBARU
+========================= */
+
+.lihat-semua {
+    font-size: 14px;
+    color: #6f42c1;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.lihat-semua:hover {
+    text-decoration: underline;
+}
+
+/* CARD */
+.video-card {
+    background: #fff;
+    border-radius: 22px;
+    overflow: hidden;
+    box-shadow: 0 18px 40px rgba(0,0,0,0.08);
+    transition: all 0.3s ease;
+}
+
+.video-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 28px 60px rgba(111,66,193,0.2);
+}
+
+/* THUMB */
+.video-thumb {
+    position: relative;
+    height: 200px;
+    background: #f3f3f3;
+}
+
+.video-thumb img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* PLAY BUTTON */
+.play-btn {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.play-btn i {
+    width: 56px;
+    height: 56px;
+    background: rgba(111,66,193,0.9);
+    color: #fff;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 18px;
+    box-shadow: 0 12px 30px rgba(111,66,193,0.4);
+}
+
+/* BODY */
+.video-body {
+    padding: 18px 20px 22px;
+}
+
+.video-body h6 {
+    margin: 0;
+    font-weight: 600;
+    color: #2e1c4e;
+}
+
+.video-body p {
+    margin: 8px 0 0;
+    font-size: 14px;
+    color: #666;
+}
+/*  */
+.lihat-semua {
+    color: #6f42c1;
+    font-weight: 500;
+    text-decoration: none;
+}
+
+.lihat-semua:hover {
+    text-decoration: underline;
+}
+/*  */
+.prodi-card {
+    background: #fff;
+    padding: 36px 24px;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.06);
+    transition: all 0.35s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+.prodi-card::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        180deg,
+        rgba(128, 0, 128, 0.12),
+        rgba(128, 0, 128, 0)
+    );
+    opacity: 0;
+    transition: 0.3s;
+}
+
+.prodi-card:hover::before {
+    opacity: 1;
+}
+
+.prodi-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 22px 50px rgba(128, 0, 128, 0.25);
+}
+
+/* ICON */
+.prodi-icon {
+    width: 70px;
+    height: 70px;
+    border-radius: 18px;
+    background: linear-gradient(135deg, #8e44ad, #c084fc);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto;
+    color: #fff;
+    font-size: 28px;
+    box-shadow: 0 10px 25px rgba(128, 0, 128, 0.4);
+}
+/*  */
+.accordion-button {
+    border-radius: 16px !important;
+    font-weight: 500;
+}
+
+.accordion-button:not(.collapsed) {
+    background-color: rgba(128, 0, 128, 0.08);
+    color: #5e2b97;
+}
+
+.accordion-item {
+    overflow: hidden;
+}
+/* login */
+.text-purple {
+    color: #7b2cbf;
+}
+
+.form-control:focus {
+    border-color: #9d4edd;
+    box-shadow: 0 0 0 0.15rem rgba(157, 78, 221, 0.25);
+}
+
+.input-group-text {
+    border-right: 0;
+}
+
+.input-group .form-control {
+    border-left: 0;
+}
+
+
+/* tampilan user */
+.menu-card {
+    transition: all .25s ease;
+    background: #fff;
+}
+
+.menu-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 16px 40px rgba(128,0,128,.15);
+}
+
+.hero-image-card {
+    position: relative;
+    background: #fff;
+    border-radius: 24px;
+    padding: 20px;
+    box-shadow: 0 30px 60px rgba(0,0,0,.15);
+}
+
+.hero-image-card img {
+    width: 100%;
+    border-radius: 16px;
+}
+
+.hero-image-badge {
+    position: absolute;
+    top: 16px;
+    left: 16px;
+    background: #6f42c1;
+    color: #fff;
+    padding: 6px 14px;
+    border-radius: 999px;
+    font-size: 13px;
+}
+
+.hero-image-footer {
+    margin-top: 14px;
+    text-align: center;
+}
+.text-purple {
+    color: #6f2dbd;
+}
+
+.btn-outline-purple {
+    border: 1px solid #6f2dbd;
+    color: #6f2dbd;
+}
+
+.btn-outline-purple:hover {
+    background: #6f2dbd;
+    color: #fff;
+}
+.nav-link {
+    cursor: pointer;
+}
+
+.nav-link:hover {
+    color: #6f42c1; /* ungu */
+}
+/* responsvie */
+.text-purple {
+    color: #6f42c1;
+}
+
+.bg-purple {
+    background-color: #6f42c1;
+}
+
+.navbar .nav-link {
+    cursor: pointer;
+}
+
+.navbar .nav-link:hover {
+    color: #6f42c1;
+}
+
+.navbar.fixed-bottom .nav-item {
+    font-size: 12px;
+    cursor: pointer;
+}
+.dropdown-toggle::after {
+    display: none;
+}
+/* footer mahasiswa */
+@media (max-width: 991px) {
+    main {
+        padding-bottom: 110px; /* SESUAI tinggi bottom navbar */
+    }
+}
+/* mata kuliah */
+/* ===============================
+   SECTION
+================================ */
+.mk-section {
+    padding: 100px 0;
+    background:
+        radial-gradient(circle at 1px 1px, rgba(128,0,128,.18) 1px, transparent 0),
+        linear-gradient(180deg, rgba(128,0,128,.12), rgba(128,0,128,.04));
+    background-size: 22px 22px, cover;
+}
+
+/* ===============================
+   CARD MATA KULIAH
+================================ */
+.mk-card {
+    background: rgba(255,255,255,.8);
+    backdrop-filter: blur(14px);
+    border-radius: 26px;
+    padding: 32px;
+    box-shadow: 0 20px 40px rgba(128,0,128,.18);
+}
+
+/* ===============================
+   BADGE & PROGRESS
+================================ */
+.mk-badge {
+    background: linear-gradient(135deg, #7b2cbf, #9d4edd);
+    color: #fff;
+    font-size: 12px;
+    padding: 6px 14px;
+    border-radius: 999px;
+    font-weight: 600;
+}
+
+.mk-progress {
+    height: 6px;
+    background: rgba(128,0,128,.15);
+    border-radius: 999px;
+    overflow: hidden;
+}
+
+.mk-progress-bar {
+    height: 100%;
+    background: linear-gradient(90deg, #7b2cbf, #c77dff);
+}
+
+/* ===============================
+   MENU CARD
+================================ */
+.mk-menu-card {
+    background: linear-gradient(180deg, #ffffff, #f9f5ff);
+    border-radius: 22px;
+    padding: 26px 16px;
+    transition: all .35s ease;
+    box-shadow: 0 12px 30px rgba(128,0,128,.18);
+}
+
+.mk-menu-card:hover {
+    transform: translateY(-10px) scale(1.02);
+    box-shadow: 0 22px 50px rgba(128,0,128,.35);
+}
+
+/* ===============================
+   ICON
+================================ */
+.icon-circle {
+    width: 58px;
+    height: 58px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #7b2cbf, #9d4edd);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: auto;
+    color: #fff;
+    font-size: 22px;
+    box-shadow: 0 8px 20px rgba(128,0,128,.45);
+}
+
+/* ===============================
+   TEXT
+================================ */
+.text-purple {
+    color: #7b2cbf;
+}
+/* profile */
+/* ================= PROFILE PAGE ================= */
+
+/* ================= PROFILE PAGE ================= */
+
+/* ===============================
+   SECTION & BACKGROUND
+================================ */
+.profile-section {
+    position: relative;
+    min-height: 100vh;
+    padding: 100px 0;
+    overflow: hidden;
+}
+
+.profile-bg {
+    position: absolute;
+    inset: 0;
+    background:
+        radial-gradient(circle at 20% 30%, rgba(123,44,191,.15) 2px, transparent 2px),
+        radial-gradient(circle at 80% 70%, rgba(123,44,191,.15) 2px, transparent 2px);
+    background-size: 40px 40px;
+    z-index: -1;
+}
+
+/* ===============================
+   WRAPPER (GRID)
+================================ */
+.profile-wrapper {
+    display: grid;
+    grid-template-columns: 1.3fr 1fr; /* image | card */
+    gap: 60px;
+    align-items: center;
+    justify-content: center;
+}
+
+/* ===============================
+   IMAGE
+================================ */
+.profile-image img {
+    width: 360px;
+    max-width: 100%;
+    animation: float 4s ease-in-out infinite;
+}
+
+@keyframes float {
+    0% { transform: translateY(0); }
+    50% { transform: translateY(-12px); }
+    100% { transform: translateY(0); }
+}
+
+/* ===============================
+   CARD (LEBAR, BUKAN LOGIN)
+================================ */
+.profile-card {
+    width: 100%;
+    max-width: 560px; /* 🔥 bikin beda dari login */
+    background: rgba(255,255,255,.95);
+    border-radius: 24px;
+    padding: 40px 45px;
+    box-shadow: 0 25px 60px rgba(0,0,0,.15);
+}
+
+/* ===============================
+   AVATAR
+================================ */
+.profile-avatar {
+    width: 90px;
+    height: 90px;
+    background: linear-gradient(135deg, #7b2cbf, #9d4edd);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+    font-size: 34px;
+    margin: auto;
+}
+
+/* ===============================
+   FORM ICON (INPUT ONLY)
+================================ */
+.form-icon {
+    position: relative;
+}
+
+.form-icon i {
+    position: absolute;
+    top: 50%;
+    left: 16px;
+    transform: translateY(-50%);
+    color: #7b2cbf;
+}
+
+.form-icon .form-control {
+    padding-left: 45px;
+    border-radius: 999px;
+    height: 48px;
+}
+
+
+
+/* PASSWORD TOGGLE */
+.toggle-password {
+    position: absolute;
+    top: 50%;
+    right: 18px;
+    transform: translateY(-50%);
+    cursor: pointer;
+    color: #999;
+}
+
+
+
+
+/* ===============================
+   SELECT / DROPDOWN
+================================ */
+.input-group .form-select {
+    border-radius: 999px;
+    height: 48px;
+}
+
+/* ===============================
+   BUTTON
+================================ */
+.btn-purple {
+    background: linear-gradient(135deg, #7b2cbf, #5a189a);
+    border: none;
+    color: #fff;
+}
+
+.btn-purple:hover {
+    opacity: 0.9;
+    color: #fff;
+}
+
+/* ===============================
+   MOBILE
+================================ */
+@media (max-width: 768px) {
+    .profile-wrapper {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .profile-image img {
+        width: 260px;
+        margin: 0 auto;
+        display: block;
+    }
+
+    .profile-card {
+        max-width: 100%;
+        padding: 30px;
+    }
+}
+/* Materi */
+/* ================= MATERI ================= */
+
+.materi-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 20px;
+    border-radius: 18px;
+    background: #fff;
+    box-shadow: 0 10px 25px rgba(123,44,191,.12);
+    margin-bottom: 16px;
+    transition: .3s ease;
+}
+
+.materi-item:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 15px 35px rgba(123,44,191,.2);
+}
+
+.materi-icon {
+    width: 52px;
+    height: 52px;
+    border-radius: 50%;
+    background: #8e44ad;
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 22px;
+}
+
+/* ================= MATERI ================= */
+
+.materi-item {
+    padding: 22px;
+    border-radius: 20px;
+    background: #fff;
+    box-shadow: 0 12px 30px rgba(123,44,191,.12);
+    margin-bottom: 20px;
+}
+
+/* ICON */
+.materi-icon {
+    width: 52px;
+    height: 52px;
+    border-radius: 50%;
+    background: #8e44ad;
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 22px;
+}
+
+/* BUTTON MATERI (GANTI PUTIH) */
+.btn-materi {
+    background: linear-gradient(135deg, #7b2cbf, #9d4edd);
+    color: #fff;
+    border: none;
+    font-size: 14px;
+}
+
+.btn-materi:hover {
+    opacity: .9;
+    color: #fff;
+}
+
+/* SUB MATERI */
+.materi-sublist {
+    list-style: none;
+    padding-left: 68px;
+    margin-bottom: 0;
+}
+
+.materi-sublist li {
+    font-size: 14px;
+    color: #555;
+    margin-bottom: 6px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.materi-sublist li i {
+    font-size: 6px;
+    color: #7b2cbf;
+}
+.btn-purple {
+    background: linear-gradient(135deg, #7b2cbf, #9d4edd);
+    border: none;
+    color: #fff !important;
+}
+
+.btn-purple:hover {
+    color: #fff !important;
+    opacity: 0.9;
+}
+
+
+
+
+/*  */
+.play-overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(0,0,0,.4);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+    font-size: 40px;
+}
+
+
+/* ujian */
+.text-purple {
+    color: #7e3af2;
+}
+
+.bg-purple {
+    background-color: #7e3af2;
+}
+
+.btn-purple {
+    background-color: #7e3af2;
+    color: #fff;
+}
+
+.btn-purple:hover {
+    background-color: #6b2bd9;
+}
+
+.ujian-page {
+    user-select: none;
+}

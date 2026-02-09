@@ -1,0 +1,338 @@
+/* =================================================
+   ROOT COLOR SYSTEM (MODERN SOFT PURPLE)
+================================================= */
+:root {
+    --purple-main: #6f2dbd;
+    --purple-soft: #b8a1ea;
+    --purple-dark: #4a148c;
+    --bg-soft: #f6f4fb;
+    --text-dark: #2f2f2f;
+}
+
+/* =================================================
+   GLOBAL RESET (AMAN)
+================================================= */
+html, body {
+    height: 100%;
+}
+
+body {
+    margin: 0;
+    overflow: hidden; /* ⬅️ KUNCI SCROLL BODY */
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+/* =================================================
+   GLOBAL APP
+================================================= */
+.dosen-app {
+    background: var(--bg-soft);
+    height: 100vh;
+    color: var(--text-dark);
+    overflow: hidden;
+}
+
+/* =================================================
+   NAVBAR
+================================================= */
+.navbar.bg-purple {
+    height: 56px;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 1100;
+
+    background:
+        radial-gradient(circle at 1px 1px, rgba(255,255,255,.12) 1px, transparent 0),
+        linear-gradient(135deg, var(--purple-main), var(--purple-soft)) !important;
+    background-size: 18px 18px, cover;
+
+    box-shadow: 0 6px 18px rgba(111,45,189,.25);
+}
+
+/* =================================================
+   SIDEBAR
+================================================= */
+.sidebar {
+    position: fixed;
+    top: 56px;
+    left: 0;
+    width: 260px;
+    height: calc(100vh - 56px);
+    z-index: 1000;
+
+    background:
+        radial-gradient(circle at 1px 1px, rgba(255,255,255,.08) 1px, transparent 0),
+        linear-gradient(180deg, var(--purple-dark), var(--purple-main));
+    background-size: 20px 20px, cover;
+
+    overflow-y: auto;
+}
+
+/* Sidebar links */
+.sidebar .nav-link {
+    color: #fff;
+    padding: 10px 14px;
+    border-radius: 10px;
+    margin-bottom: 4px;
+
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    transition: .2s ease;
+}
+
+.sidebar .nav-link:hover {
+    background: rgba(255,255,255,.15);
+    transform: translateX(3px);
+}
+
+.sidebar i {
+    color: #fff;
+    font-size: .95rem;
+}
+
+/* ACTIVE SIDEBAR */
+.sidebar .nav-link.active {
+    background: rgba(255,255,255,.25);
+    font-weight: 600;
+    box-shadow: inset 4px 0 0 #ffffff;
+}
+
+/* =================================================
+   CONTENT AREA (SCROLL DISINI)
+================================================= */
+.content-area {
+    position: fixed;
+    top: 56px;
+    left: 260px;
+    right: 0;
+    bottom: 0;
+
+    padding: 20px;
+    overflow-y: auto;
+
+    background: var(--bg-soft);
+}
+
+/* =================================================
+   HERO DASHBOARD
+================================================= */
+.dashboard-hero {
+    background:
+        radial-gradient(circle at 1px 1px, rgba(255,255,255,.18) 1px, transparent 0),
+        linear-gradient(135deg, var(--purple-main), var(--purple-soft));
+    background-size: 16px 16px, cover;
+
+    color: #fff;
+    padding: 22px 26px;
+    border-radius: 20px;
+
+    box-shadow: 0 16px 36px rgba(111,45,189,.28);
+}
+
+/* =================================================
+   GRID FIX
+================================================= */
+.row.g-4 {
+    margin-top: 12px;
+}
+
+/* =================================================
+   MENU CARD
+================================================= */
+.menu-card {
+    background:
+        radial-gradient(circle at 1px 1px, rgba(111,45,189,.05) 1px, transparent 0),
+        #ffffff;
+    background-size: 18px 18px, cover;
+
+    border-radius: 20px;
+    padding: 18px;
+    height: 100%;
+    text-align: center;
+
+    box-shadow: 0 12px 28px rgba(111,45,189,.14);
+    transition: .25s ease;
+}
+
+.menu-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 22px 45px rgba(111,45,189,.25);
+}
+
+/* =================================================
+   BUTTON
+================================================= */
+.btn-outline-purple {
+    border: 1px solid var(--purple-main);
+    color: var(--purple-main);
+}
+
+.btn-outline-purple:hover {
+    background: var(--purple-main);
+    color: #fff;
+}
+
+/* =================================================
+   RESPONSIVE MOBILE
+================================================= */
+@media (max-width: 991px) {
+
+    .sidebar {
+        transform: translateX(-100%);
+        transition: .3s ease;
+    }
+
+    .sidebar.show {
+        transform: translateX(0);
+    }
+
+    .content-area {
+        left: 0;
+        padding: 16px;
+    }
+
+    .dashboard-hero {
+        padding: 18px 20px;
+    }
+}
+
+
+.btn-purple {
+    background:
+        radial-gradient(circle at 1px 1px, rgba(255,255,255,.18) 1px, transparent 0),
+        linear-gradient(135deg, var(--purple-main), var(--purple-soft));
+   
+    color: #fff;
+  
+    border-radius: 20px;
+
+    box-shadow: 0 16px 36px rgba(111,45,189,.28);
+    color: #fff;
+    border: none;
+}
+
+.btn-purple:hover {
+    background-color: #4a148c;
+    color: #fff;
+}
+
+.btn-purple:active {
+    background-color: #38006b;
+}
+
+
+
+
+/* =================================================
+   MODAL FIX (Z-INDEX SOLUTION)
+================================================= */
+
+/* Override untuk semua modal */
+.modal {
+    z-index: 2000 !important;
+    position: fixed !important;
+}
+
+.modal-backdrop {
+    z-index: 1900 !important;
+}
+
+/* Untuk SweetAlert2 */
+.swal2-container {
+    z-index: 9999 !important;
+}
+
+.swal2-popup {
+    margin-top: 60px; /* Sesuaikan dengan tinggi navbar */
+}
+
+/* =================================================
+   NAVBAR ADJUSTMENT
+================================================= */
+.navbar.bg-purple {
+    z-index: 1000 !important; /* Kurangi dari 1100 ke 1000 */
+}
+
+/* =================================================
+   FIX OVERFLOW FOR MODAL
+================================================= */
+body.modal-open {
+    overflow: auto !important; /* Izinkan scroll saat modal terbuka */
+}
+
+/* =================================================
+   CUSTOM MODAL STYLES
+================================================= */
+.modal-custom {
+    z-index: 2000;
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background: white;
+    padding: 2rem;
+    border-radius: 12px;
+    box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+    max-width: 90%;
+    max-height: 80vh;
+    overflow-y: auto;
+}
+
+.modal-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0,0,0,0.5);
+    z-index: 1999;
+}
+
+
+/* =================================================
+   BOOTSTRAP MODAL FIX (KUNCI UTAMA)
+================================================= */
+
+/* Modal backdrop - harus di atas navbar */
+.modal-backdrop {
+    z-index: 1050 !important;
+    position: fixed !important;
+    top: 0 !important;
+    left: 0 !important;
+    width: 100vw !important;
+    height: 100vh !important;
+    background-color: rgba(0, 0, 0, 0.5) !important;
+}
+
+/* Modal dialog - harus di atas backdrop */
+.modal {
+    z-index: 1060 !important;
+    position: fixed !important;
+    top: 0 !important;
+    left: 0 !important;
+    width: 100% !important;
+    height: 100% !important;
+    overflow-x: hidden !important;
+    overflow-y: auto !important;
+}
+
+/* Modal content - tambah margin top */
+.modal-content {
+    margin-top: 70px !important;
+    position: relative !important;
+    z-index: 1061 !important;
+}
+
+/* Untuk modal yang sedang terbuka */
+.modal.show {
+    display: block !important;
+}
+
+/* Navbar dengan z-index lebih rendah */
+.navbar.bg-purple {
+    z-index: 1000 !important; /* Pastikan lebih rendah dari modal */
+}

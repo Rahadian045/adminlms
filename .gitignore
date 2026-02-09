@@ -1,0 +1,24 @@
+# Environment
+.env
+
+# Dependencies
+/node_modules
+/vendor
+
+# Laravel
+/storage/*
+!/storage/app
+!/storage/app/public
+/public/storage
+/public/hot
+
+# Vite
+vite.config.js.timestamp-*
+
+# Logs
+npm-debug.log*
+yarn-error.log*
+
+# OS
+.DS_Store
+Thumbs.db
